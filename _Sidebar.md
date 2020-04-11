@@ -7,3 +7,4 @@
 * [Hardware](./Hardware)
   * [Circuit Design](./Circuit-Design)
   * [3D Design](./3D-Design)
+* [Authors](./Authors)
