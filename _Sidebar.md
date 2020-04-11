@@ -1,5 +1,6 @@
 # Contents
 
+* [Home](./)
 * [About](./About)
 * [Software](./Software)
   * [Gun Scripts](./Gun-Scripts)
