@@ -1,4 +1,2 @@
-Welcome to the pinerf wiki!
-Here you can find setup and usage instructions on operating the nerf blaster
-
-Coming soon...
+Welcome to the PiNerf wiki!
+Here you can find setup and usage instructions on operating the Nerf blaster, including any appropriate software or hardware requirements.
