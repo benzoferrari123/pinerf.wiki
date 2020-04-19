@@ -1,19 +1,5 @@
-Trigger pulled and no face detected -> Do not fire# Structure
+# Overview
 
-In this project, two separate Raspberry Pis are used with two separate functions: a Pi Zero located internally within the Nerf gun and a Raspberry Pi located at the turret base. 
+To meet the project's goal of only allowing the user to fire the gun when the correct face is detected, 2 hardware components were required. The first was a voltage regulator so that the onboard Raspberry Pi Zero could receive reliable power, allowing for control of the second part of the hardware solution among other things. The second part is a system capable of separating the 3.3V of the trigger mechanism from the Nerf's main board in a manner that allows the connection to only be made when the correct face is detected from the onboard camera. 
 
-The Pi Zero is responsible for handling the scripts associated with the operation of the gun itself. The turret base is responsible for performing the facial recognition algorithms, alongside any digital signal processing required. 
-
-The Pi Zero will run Python and the main Pi will run C++ software.
-# Security Information
-
-When configuring both of the Pis, security is an important aspect especially in the context of guns. Given the emphasis on security, the following steps must be taken to help prevent unauthorised access:
-
-- Configure both of the Pis to be connected onto a hidden, secured, wifi network
-- Change the default password of the raspberry pi user
-- Use local accounts rather than default root accounts
-- Configure SSH to only allow certain users to access SSH (and disable root login)
-- Enable SSH keys to prevent sending raw passwords over the network
-- Enable a firewall to manage open communication ports
-- Disable unneccessary programs
-- Use SCP rather than FTP for file transfer
+The hardware component of the lab was hindered by the spread of coronavirus. Before losing access to the lab, the voltage regulator system and a solution for the trigger mechanism were tested as proofs-of-concept on the Nerf gun.
